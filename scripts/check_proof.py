@@ -5,6 +5,7 @@ CI passes the body in the PR_BODY environment variable. Locally, pass a
 file path, or pipe the body on stdin.
 
 The check enforces shape. A human still judges whether the proof is true.
+When a heading is repeated, the last copy is the one that is checked.
 """
 
 from __future__ import annotations
@@ -42,14 +43,13 @@ def load_body() -> str:
 
 
 def heading_body(text: str, heading: str) -> str | None:
-    """Return the text under heading, or None when the heading is absent."""
+    """Return the text under the last copy of heading, or None if absent."""
     level = len(heading) - len(heading.lstrip("#"))
     lines = text.splitlines()
     start = None
     for index, line in enumerate(lines):
         if line.strip() == heading:
             start = index + 1
-            break
     if start is None:
         return None
 

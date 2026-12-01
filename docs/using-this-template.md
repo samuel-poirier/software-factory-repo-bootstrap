@@ -37,4 +37,4 @@ Follow `docs/branch-protection.md` and create the ruleset. Until that ruleset ex
 
 ## Choose a license
 
-This starter does not add a `LICENSE` file. Pick one before you publish the new repository. That choice belongs to the human owner.
+This starter includes the MIT License in `LICENSE`. A repository created from the template inherits that file. Replace it before you publish if you need a different license. That choice belongs to the human owner.

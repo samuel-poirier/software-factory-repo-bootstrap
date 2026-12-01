@@ -2,7 +2,7 @@
 
 A stack-agnostic starter for a git repository that coding agents implement and a human merges. Agents open pull requests and attach proof. Humans review that proof and are the only ones who merge.
 
-There is no application stack and no `LICENSE` yet. Both are decisions for the human owner. See [docs/using-this-template.md](docs/using-this-template.md).
+There is no application stack yet. That choice belongs to the human owner. This repository is under the MIT License in `LICENSE`. See [docs/using-this-template.md](docs/using-this-template.md).
 
 ## Quick start
 
@@ -10,7 +10,7 @@ There is no application stack and no `LICENSE` yet. Both are decisions for the h
 2. Rename the project in this file and in `AGENTS.md`. Point `.github/CODEOWNERS` at the human who merges.
 3. Create the ruleset in [docs/branch-protection.md](docs/branch-protection.md).
 4. Add a stack with `.agents/skills/bootstrap-stack/SKILL.md`, and replace the placeholder `test` job.
-5. Choose a license.
+5. Confirm the license. This starter ships the MIT License in `LICENSE`. Replace that file if the new repository needs a different license.
 
 Agents read [AGENTS.md](AGENTS.md) before they edit. Skills are in `.agents/skills/`.
 
@@ -22,6 +22,7 @@ An agent starts from an issue, branches, commits, and opens a pull request. The 
 
 ```text
 .
+├── LICENSE                   # MIT License
 ├── AGENTS.md                 # agent contract (source of truth)
 ├── CLAUDE.md                 # pointer to AGENTS.md
 ├── GEMINI.md                 # pointer to AGENTS.md
